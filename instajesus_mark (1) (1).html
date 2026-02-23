@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>@JesusInTheStorm_439 · Instagram</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ig-bg: #fafafa;
+    --ig-white: #ffffff;
+    --ig-border: #dbdbdb;
+    --ig-text: #262626;
+    --ig-secondary: #8e8e8e;
+    --ig-blue: #0095f6;
+    --ig-storm: #2c3e6b;
+    --ig-calm: #7bb3d0;
+    --ig-gold: #c9a227;
+  }
+
+  body {
+    font-family: 'DM Sans', -apple-system, sans-serif;
+    background: var(--ig-bg);
+    color: var(--ig-text);
+    min-height: 100vh;
+  }
+
+  /* ── TOP NAV ── */
+  .navbar {
+    background: var(--ig-white);
+    border-bottom: 1px solid var(--ig-border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    height: 54px;
+  }
+
+  .navbar-inner {
+    width: 100%;
+    max-width: 935px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-style: italic;
+    color: var(--ig-text);
+    letter-spacing: -0.5px;
+  }
+
+  .nav-icons { display: flex; gap: 18px; align-items: center; }
+  .nav-icons svg { width: 24px; height: 24px; fill: var(--ig-text); cursor: pointer; }
+
+  /* ── MAIN WRAPPER ── */
+  .main {
+    max-width: 935px;
+    margin: 30px auto;
+    padding: 0 20px;
+  }
+
+  /* ── PROFILE HEADER ── */
+  .profile-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 80px;
+    margin-bottom: 44px;
+  }
+
+  /* Profile picture */
+  .profile-pic-wrap {
+    flex-shrink: 0;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: #020810;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 0 0 3px white, 0 0 0 5px var(--ig-border);
+    overflow: hidden;
+  }
+
+  /* Storm-to-calm SVG illustration inside profile pic */
+  .storm-scene {
+    width: 110px;
+    height: 110px;
+  }
+
+  /* Profile info */
+  .profile-info { flex: 1; }
+
+  .profile-top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+  }
+
+  .username {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+    color: var(--ig-text);
+  }
+
+  .btn-follow {
+    background: var(--ig-blue);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .btn-message {
+    background: transparent;
+    border: 1px solid var(--ig-border);
+    border-radius: 8px;
+    padding: 7px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 16px;
+  }
+
+  .stat-item { font-size: 15px; }
+  .stat-item strong { font-weight: 600; }
+
+  .profile-name {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+
+  .profile-bio {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ig-text);
+    max-width: 400px;
+  }
+
+  .profile-bio em {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: var(--ig-storm);
+    font-size: 15px;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .hashtag { color: var(--ig-blue); font-weight: 500; }
+
+  /* Gospel info tag */
+  .gospel-tag {
+    display: inline-block;
+    margin-top: 8px;
+    background: linear-gradient(135deg, var(--ig-storm), var(--ig-calm));
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 3px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.3px;
+  }
+
+  /* ── STORY HIGHLIGHTS ── */
+  .highlights-section { margin-bottom: 40px; }
+
+  .highlights-row {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+
+  .highlight {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .highlight-ring {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid var(--ig-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    background: white;
+    padding: 2px;
+  }
+
+  .highlight-label {
+    font-size: 12px;
+    color: var(--ig-text);
+    text-align: center;
+    max-width: 70px;
+    line-height: 1.3;
+  }
+
+  /* ── TAB BAR ── */
+  .tab-bar {
+    display: flex;
+    border-top: 1px solid var(--ig-border);
+    margin-bottom: 4px;
+  }
+
+  .tab {
+    flex: 1;
+    text-align: center;
+    padding: 14px 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--ig-secondary);
+    cursor: pointer;
+    border-top: 1px solid transparent;
+    margin-top: -1px;
+  }
+
+  .tab.active {
+    color: var(--ig-text);
+    border-top-color: var(--ig-text);
+  }
+
+  /* ── POSTS GRID ── */
+  .posts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+  }
+
+  .post-tile {
+    aspect-ratio: 1;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    background: #dde8f0;
+  }
+
+  .post-tile:hover .post-overlay { opacity: 1; }
+
+  .post-tile svg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .post-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+    opacity: 0;
+    transition: opacity 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+  }
+
+  .post-overlay span { display: flex; align-items: center; gap: 6px; }
+
+  /* ── FEATURED POST (full card below grid) ── */
+  .featured-section {
+    margin-top: 40px;
+    background: white;
+    border: 1px solid var(--ig-border);
+    border-radius: 3px;
+    max-width: 614px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .post-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .post-avatar {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--ig-storm), var(--ig-calm));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .post-username-sm { font-size: 14px; font-weight: 600; }
+  .post-location { font-size: 12px; color: var(--ig-secondary); }
+
+  .post-image-full {
+    width: 100%;
+    aspect-ratio: 1;
+    background: linear-gradient(180deg, #0a1628 0%, #1a3a6b 25%, #2c5f8a 50%, #4a90b8 70%, #8abdd6 85%, #c5dfe8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .post-image-full svg { width: 80%; height: 80%; }
+
+  /* Scripture overlay text on image */
+  .scripture-overlay {
+    position: absolute;
+    bottom: 24px;
+    left: 0; right: 0;
+    text-align: center;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 18px;
+    font-weight: 400;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+    padding: 0 30px;
+    line-height: 1.5;
+  }
+
+  .post-actions {
+    padding: 8px 16px 4px;
+    display: flex;
+    gap: 16px;
+  }
+
+  .post-actions svg { width: 24px; height: 24px; fill: none; stroke: var(--ig-text); stroke-width: 2; cursor: pointer; }
+  .post-actions svg.filled { fill: #ed4956; stroke: #ed4956; }
+
+  .post-likes { padding: 0 16px 4px; font-size: 14px; font-weight: 600; }
+
+  .post-caption {
+    padding: 0 16px 8px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .post-caption .cap-user { font-weight: 600; margin-right: 6px; }
+
+  .post-comments-link {
+    padding: 0 16px 4px;
+    font-size: 14px;
+    color: var(--ig-secondary);
+    cursor: pointer;
+  }
+
+  .post-timestamp {
+    padding: 0 16px 16px;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--ig-secondary);
+  }
+
+  /* ── COMMENT-STYLE EXEGESIS CARDS ── */
+  .exegesis-section {
+    max-width: 614px;
+    margin: 40px auto;
+  }
+
+  .exegesis-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: var(--ig-storm);
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: 0.3px;
+  }
+
+  .exegesis-card {
+    background: white;
+    border: 1px solid var(--ig-border);
+    border-radius: 3px;
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px 8px;
+    border-bottom: 1px solid var(--ig-border);
+  }
+
+  .card-icon {
+    font-size: 22px;
+    width: 38px; height: 38px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--ig-bg);
+    border-radius: 50%;
+    border: 1px solid var(--ig-border);
+  }
+
+  .card-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--ig-storm);
+  }
+
+  .card-sublabel { font-size: 12px; color: var(--ig-secondary); }
+
+  .card-body { padding: 14px 16px; font-size: 14px; line-height: 1.65; color: var(--ig-text); }
+
+  .card-body ul { list-style: none; }
+  .card-body ul li { padding: 3px 0; }
+  .card-body ul li::before { content: "✦  "; color: var(--ig-calm); font-size: 10px; }
+
+  .card-body .verse-block {
+    background: linear-gradient(135deg, #f0f6fb, #e8f0f8);
+    border-left: 3px solid var(--ig-calm);
+    border-radius: 0 6px 6px 0;
+    padding: 12px 16px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--ig-storm);
+    margin: 8px 0;
+  }
+
+  .card-body .verse-ref {
+    font-family: 'DM Sans', sans-serif;
+    font-style: normal;
+    font-size: 12px;
+    color: var(--ig-secondary);
+    font-weight: 600;
+    margin-top: 6px;
+    display: block;
+  }
+
+  /* ── GOSPEL BACKGROUND SECTION ── */
+  .gospel-bg-section {
+    max-width: 614px;
+    margin: 0 auto 40px;
+    background: linear-gradient(135deg, var(--ig-storm) 0%, #1a3a6b 100%);
+    border-radius: 12px;
+    padding: 28px 28px;
+    color: white;
+  }
+
+  .gospel-bg-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 16px;
+    opacity: 0.85;
+    letter-spacing: 0.5px;
+  }
+
+  .gospel-bg-section .bg-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .bg-item {
+    background: rgba(255,255,255,0.1);
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 13px;
+    line-height: 1.5;
+    border: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .bg-item strong {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.65;
+    margin-bottom: 4px;
+  }
+
+  /* Footer */
+  .ig-footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 12px;
+    color: var(--ig-secondary);
+    border-top: 1px solid var(--ig-border);
+    margin-top: 40px;
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: 0.5px;
+  }
+
+  @media (max-width: 600px) {
+    .profile-header { flex-direction: column; gap: 20px; align-items: center; text-align: center; }
+    .profile-top { justify-content: center; }
+    .stats { justify-content: center; }
+    .gospel-bg-section .bg-grid { grid-template-columns: 1fr; }
+    .profile-bio { max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <span class="nav-logo">Instagram</span>
+    <div class="nav-icons">
+      <!-- home icon -->
+      <svg viewBox="0 0 24 24"><path d="M9 22V12h6v10M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <!-- search -->
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <!-- heart -->
+      <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <!-- user -->
+      <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    </div>
+  </div>
+</nav>
+
+<div class="main">
+
+  <!-- PROFILE HEADER -->
+  <div class="profile-header">
+
+    <div class="profile-pic-wrap">
+      <!-- Boat in stormy night SVG -->
+      <svg class="storm-scene" viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg" style="width:150px;height:150px;">
+        <defs>
+          <linearGradient id="pfpSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#020810"/>
+            <stop offset="60%" stop-color="#071428"/>
+            <stop offset="100%" stop-color="#0d2040"/>
+          </linearGradient>
+          <linearGradient id="pfpSea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0d2040"/>
+            <stop offset="100%" stop-color="#020810"/>
+          </linearGradient>
+        </defs>
+        <!-- Dark stormy sky -->
+        <rect width="110" height="110" fill="url(#pfpSky)"/>
+        <!-- Heavy storm clouds -->
+        <ellipse cx="25" cy="22" rx="32" ry="16" fill="#0a0f1e" opacity="0.95"/>
+        <ellipse cx="15" cy="15" rx="22" ry="12" fill="#060c18" opacity="1"/>
+        <ellipse cx="70" cy="18" rx="38" ry="15" fill="#080e1c" opacity="0.95"/>
+        <ellipse cx="95" cy="25" rx="22" ry="11" fill="#0a1020" opacity="0.9"/>
+        <ellipse cx="50" cy="30" rx="35" ry="12" fill="#0d1628" opacity="0.85"/>
+        <!-- Lightning bolt -->
+        <polygon points="42,24 36,50 44,48 38,68" fill="#ffe566" opacity="0.95"/>
+        <!-- Lightning glow -->
+        <ellipse cx="40" cy="46" rx="8" ry="18" fill="#ffe566" opacity="0.08"/>
+        <!-- Rain streaks -->
+        <line x1="20" y1="38" x2="14" y2="60" stroke="#2a5a8a" stroke-width="0.8" opacity="0.5"/>
+        <line x1="35" y1="35" x2="29" y2="58" stroke="#2a5a8a" stroke-width="0.8" opacity="0.45"/>
+        <line x1="60" y1="33" x2="54" y2="56" stroke="#2a5a8a" stroke-width="0.8" opacity="0.45"/>
+        <line x1="80" y1="36" x2="74" y2="58" stroke="#2a5a8a" stroke-width="0.8" opacity="0.4"/>
+        <line x1="95" y1="34" x2="89" y2="57" stroke="#2a5a8a" stroke-width="0.8" opacity="0.4"/>
+        <line x1="10" y1="40" x2="4" y2="62" stroke="#2a5a8a" stroke-width="0.7" opacity="0.35"/>
+        <!-- Stormy sea -->
+        <rect y="72" width="110" height="38" fill="url(#pfpSea)"/>
+        <!-- Choppy waves -->
+        <path d="M0,76 Q8,70 16,76 Q24,82 32,76 Q40,70 50,76 Q58,82 68,76 Q78,70 88,76 Q98,82 110,76" stroke="#1a4a7a" stroke-width="1.5" fill="none"/>
+        <path d="M0,84 Q10,79 20,84 Q32,89 44,84 Q56,79 68,84 Q80,89 92,84 Q100,79 110,84" stroke="#1a4a7a" stroke-width="1.2" fill="none" opacity="0.8"/>
+        <path d="M0,93 Q14,88 28,93 Q42,98 56,93 Q70,88 84,93 Q96,98 110,93" stroke="#154070" stroke-width="1" fill="none" opacity="0.6"/>
+        <!-- Boat hull -->
+        <path d="M28,80 Q55,72 82,80 L78,92 Q55,98 32,92 Z" fill="#3a2008"/>
+        <!-- Mast -->
+        <line x1="55" y1="80" x2="55" y2="55" stroke="#5a3a10" stroke-width="2.5"/>
+        <!-- Sail (tattered in storm) -->
+        <path d="M55,57 L72,68 L55,78" fill="#c8b89a" opacity="0.7"/>
+        <!-- Sleeping figure silhouette (Jesus on pillow) -->
+        <ellipse cx="40" cy="84" rx="10" ry="4" fill="#c9a227" opacity="0.75"/>
+        <circle cx="31" cy="81" r="4" fill="#b8924a" opacity="0.85"/>
+        <!-- Disciple silhouettes standing/panicking -->
+        <circle cx="68" cy="77" r="3.5" fill="#1a3050" stroke="#8abdd6" stroke-width="0.5"/>
+        <circle cx="76" cy="76" r="3.5" fill="#1a3050" stroke="#8abdd6" stroke-width="0.5"/>
+      </svg>
+    </div>
+
+    <div class="profile-info">
+      <div class="profile-top">
+        <span class="username">JesusInTheStorm_439</span>
+        <button class="btn-follow">Follow</button>
+        <button class="btn-message">Message</button>
+      </div>
+      <div class="stats">
+        <div class="stat-item"><strong>7</strong> posts</div>
+        <div class="stat-item"><strong>4.39K</strong> followers</div>
+        <div class="stat-item"><strong>12</strong> following</div>
+      </div>
+      <div class="profile-name">Gospel of Mark · Mark 4:39</div>
+      <div class="profile-bio">
+        <em>"Peace, be still." Mark 4:39</em>
+        Teacher. Servant. Calm in the storm.<br>
+        Written for persecuted Christians c. 60 to 70 AD.<br>
+        Oral tradition · Eyewitness detail · Action-focused Gospel.<br>
+        <span class="hashtag">#CalmInTheChaos</span> <span class="hashtag">#FaithInTheStorm</span>
+        <span class="gospel-tag">📖 Gospel of Mark</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- STORY HIGHLIGHTS -->
+  <div class="highlights-section">
+    <div class="highlights-row">
+      <div class="highlight">
+        <div class="highlight-ring">⛈️</div>
+        <div class="highlight-label">The Storm</div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-ring">🌾</div>
+        <div class="highlight-label">Parables</div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-ring">🕊️</div>
+        <div class="highlight-label">Peace</div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-ring">📜</div>
+        <div class="highlight-label">Mark Ch. 4</div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-ring">🌱</div>
+        <div class="highlight-label">The Sower</div>
+      </div>
+      <div class="highlight">
+        <div class="highlight-ring">⚓</div>
+        <div class="highlight-label">Audience</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB BAR -->
+  <div class="tab-bar">
+    <div class="tab active">▦ Posts</div>
+    <div class="tab">🏷 Tagged</div>
+  </div>
+
+  <!-- POSTS GRID -->
+  <div class="posts-grid">
+
+    <!-- Post 1: Storm -->
+    <div class="post-tile">
+      <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0a0f1f"/>
+            <stop offset="100%" stop-color="#1e4a7a"/>
+          </linearGradient>
+        </defs>
+        <rect width="300" height="300" fill="url(#g1)"/>
+        <path d="M0,200 Q50,170 100,200 Q150,230 200,200 Q250,170 300,200 L300,300 L0,300 Z" fill="#0d2e47"/>
+        <path d="M0,220 Q75,195 150,220 Q225,245 300,220 L300,300 L0,300 Z" fill="#0a2030"/>
+        <path d="M120,60 L135,120 L110,120 L130,180" stroke="#ffd700" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <ellipse cx="80" cy="55" rx="55" ry="25" fill="#1a2a4a" opacity="0.9"/>
+        <ellipse cx="200" cy="70" rx="60" ry="22" fill="#1a2a4a" opacity="0.8"/>
+        <text x="150" y="250" text-anchor="middle" fill="white" font-family="Georgia,serif" font-style="italic" font-size="16" opacity="0.9">Mark 4:37</text>
+      </svg>
+      <div class="post-overlay"><span>♥ 439</span><span>💬 12</span></div>
+    </div>
+
+    <!-- Post 2: Sower parable -->
+    <div class="post-tile" style="background:#e8e0d0;">
+      <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="300" fill="#d4c9a8"/>
+        <rect y="210" width="300" height="90" fill="#8b6f3a"/>
+        <circle cx="150" cy="240" r="8" fill="#5a3a1a"/>
+        <circle cx="90" cy="250" r="7" fill="#5a3a1a"/>
+        <circle cx="210" cy="245" r="7" fill="#5a3a1a"/>
+        <!-- wheat sprouts -->
+        <line x1="150" y1="240" x2="150" y2="200" stroke="#4a7a2a" stroke-width="3"/>
+        <ellipse cx="150" cy="195" rx="8" ry="14" fill="#5a8a30" opacity="0.85"/>
+        <line x1="90" y1="250" x2="90" y2="195" stroke="#4a7a2a" stroke-width="2.5"/>
+        <ellipse cx="90" cy="190" rx="7" ry="12" fill="#5a8a30" opacity="0.7"/>
+        <line x1="210" y1="245" x2="210" y2="200" stroke="#4a7a2a" stroke-width="2.5"/>
+        <ellipse cx="210" cy="195" rx="7" ry="12" fill="#5a8a30" opacity="0.7"/>
+        <!-- sky -->
+        <rect width="300" height="160" fill="#c9dde8" y="0"/>
+        <circle cx="240" cy="50" r="28" fill="#f5e070" opacity="0.9"/>
+        <text x="150" y="145" text-anchor="middle" fill="#3a2a0a" font-family="Georgia,serif" font-style="italic" font-size="15">The Sower · Mark 4:3</text>
+      </svg>
+      <div class="post-overlay"><span>♥ 312</span><span>💬 8</span></div>
+    </div>
+
+    <!-- Post 3: Peace be still -->
+    <div class="post-tile">
+      <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1a3a6b"/>
+            <stop offset="55%" stop-color="#4a90b8"/>
+            <stop offset="100%" stop-color="#8ac4df"/>
+          </linearGradient>
+        </defs>
+        <rect width="300" height="300" fill="url(#g3)"/>
+        <!-- Calm sea -->
+        <rect y="200" width="300" height="100" fill="#1e5a8a" opacity="0.8"/>
+        <path d="M0,205 Q75,198 150,205 Q225,212 300,205" stroke="#a0d4ea" stroke-width="2" fill="none"/>
+        <path d="M0,218 Q75,211 150,218 Q225,225 300,218" stroke="#a0d4ea" stroke-width="1.5" fill="none" opacity="0.7"/>
+        <!-- golden glow center -->
+        <circle cx="150" cy="130" r="60" fill="#c9e8f5" opacity="0.2"/>
+        <circle cx="150" cy="130" r="35" fill="white" opacity="0.12"/>
+        <!-- Text -->
+        <text x="150" y="118" text-anchor="middle" fill="white" font-family="Georgia,serif" font-style="italic" font-size="22" font-weight="bold">"Peace,</text>
+        <text x="150" y="148" text-anchor="middle" fill="white" font-family="Georgia,serif" font-style="italic" font-size="22">be still."</text>
+        <text x="150" y="180" text-anchor="middle" fill="#c9e8f5" font-family="Georgia,serif" font-size="13">Mark 4:39</text>
+      </svg>
+      <div class="post-overlay"><span>♥ 891</span><span>💬 44</span></div>
+    </div>
+
+    <!-- Post 4: Mustard Seed -->
+    <div class="post-tile" style="background:#e0ecd8;">
+      <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="300" fill="#d8ead0"/>
+        <!-- Large tree grown from tiny seed -->
+        <circle cx="150" cy="290" r="6" fill="#7a5a1a"/>
+        <rect x="145" y="180" width="10" height="110" fill="#6a4a10"/>
+        <circle cx="150" cy="150" r="65" fill="#4a8a2a" opacity="0.85"/>
+        <circle cx="110" cy="140" r="40" fill="#3a7a20" opacity="0.8"/>
+        <circle cx="190" cy="145" r="45" fill="#3a7a20" opacity="0.75"/>
+        <circle cx="150" cy="110" r="42" fill="#5a9a30" opacity="0.7"/>
+        <!-- tiny seed at base -->
+        <circle cx="150" cy="288" r="4" fill="#c9a227"/>
+        <text x="150" y="40" text-anchor="middle" fill="#1a3a0a" font-family="Georgia,serif" font-style="italic" font-size="14">The Mustard Seed</text>
+        <text x="150" y="60" text-anchor="middle" fill="#3a5a20" font-family="Georgia,serif" font-size="12">Mark 4:30–32</text>
+      </svg>
+      <div class="post-overlay"><span>♥ 267</span><span>💬 6</span></div>
+    </div>
+
+    <!-- Post 5: Disciples in boat -->
+    <div class="post-tile">
+      <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g5" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#050d1a"/>
+            <stop offset="100%" stop-color="#0d2e47"/>
+          </linearGradient>
+        </defs>
+        <rect width="300" height="300" fill="url(#g5)"/>
+        <!-- rain lines -->
+        <line x1="40" y1="0" x2="20" y2="80" stroke="#4a90b8" stroke-width="1" opacity="0.4"/>
+        <line x1="100" y1="0" x2="80" y2="90" stroke="#4a90b8" stroke-width="1" opacity="0.4"/>
+        <line x1="160" y1="0" x2="140" y2="85" stroke="#4a90b8" stroke-width="1" opacity="0.4"/>
+        <line x1="220" y1="0" x2="200" y2="80" stroke="#4a90b8" stroke-width="1" opacity="0.4"/>
+        <line x1="280" y1="0" x2="260" y2="90" stroke="#4a90b8" stroke-width="1" opacity="0.4"/>
+        <!-- Wave crash -->
+        <path d="M0,180 Q30,150 60,180 Q90,210 120,170 Q150,140 180,175 Q210,210 240,175 Q270,145 300,180" fill="none" stroke="#4a90b8" stroke-width="3"/>
+        <path d="M0,210 Q40,185 80,210 Q120,235 160,205 Q200,180 240,205 Q270,220 300,210 L300,300 L0,300 Z" fill="#0d2240"/>
+        <!-- Boat hull -->
+        <path d="M80,245 Q150,230 220,245 L210,270 Q150,280 90,270 Z" fill="#7a5a1a"/>
+        <!-- Sleeping figure (Jesus) -->
+        <rect x="95" y="252" width="60" height="12" rx="6" fill="#c9a227" opacity="0.8"/>
+        <!-- Panicking figures -->
+        <circle cx="170" cy="248" r="7" fill="#e8d4b8"/>
+        <circle cx="190" cy="248" r="7" fill="#e8d4b8"/>
+        <text x="150" y="160" text-anchor="middle" fill="#8abdd6" font-family="Georgia,serif" font-style="italic" font-size="13">"Master, carest thou not</text>
+        <text x="150" y="178" text-anchor="middle" fill="#8abdd6" font-family="Georgia,serif" font-style="italic" font-size="13">that we perish?" – 4:38</text>
+      </svg>
+      <div class="post-overlay"><span>♥ 551</span><span>💬 19</span></div>
+    </div>
+
+    <!-- Post 6: Mark's Portrait -->
+    <div class="post-tile" style="background: linear-gradient(135deg,#1a2a4a,#2c5f8a);">
+      <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g6" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#1a2a4a"/>
+            <stop offset="100%" stop-color="#0d4a7a"/>
+          </linearGradient>
+        </defs>
+        <rect width="300" height="300" fill="url(#g6)"/>
+        <circle cx="150" cy="150" r="90" fill="none" stroke="#c9a227" stroke-width="1.5" opacity="0.4"/>
+        <circle cx="150" cy="150" r="70" fill="none" stroke="#c9a227" stroke-width="1" opacity="0.3"/>
+        <text x="150" y="110" text-anchor="middle" fill="white" font-family="Georgia,serif" font-size="13" opacity="0.7" letter-spacing="3">GOSPEL OF</text>
+        <text x="150" y="148" text-anchor="middle" fill="#c9e0f0" font-family="Georgia,serif" font-size="40" font-weight="bold">Mark</text>
+        <text x="150" y="178" text-anchor="middle" fill="#c9a227" font-family="Georgia,serif" font-style="italic" font-size="15">Chapter 4</text>
+        <text x="150" y="215" text-anchor="middle" fill="white" font-family="Georgia,serif" font-size="11" opacity="0.6">Action · Humanity · Authority</text>
+        <line x1="70" y1="230" x2="230" y2="230" stroke="#c9a227" stroke-width="0.8" opacity="0.4"/>
+        <text x="150" y="250" text-anchor="middle" fill="#8abdd6" font-family="Georgia,serif" font-style="italic" font-size="12">#CalmInTheChaos</text>
+      </svg>
+      <div class="post-overlay"><span>♥ 1.2K</span><span>💬 58</span></div>
+    </div>
+
+  </div>
+
+  <!-- FEATURED FULL POST -->
+  <div class="featured-section" style="margin-top:40px;">
+    <div class="post-header">
+      <div class="post-avatar">JIS</div>
+      <div>
+        <div class="post-username-sm">JesusInTheStorm_439</div>
+        <div class="post-location">Sea of Galilee · Mark 4:35 to 41</div>
+      </div>
+    </div>
+
+    <div class="post-image-full">
+      <!-- Atmospheric storm-to-calm scene -->
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;top:0;left:0;">
+        <defs>
+          <linearGradient id="mainSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#050a18"/>
+            <stop offset="35%" stop-color="#0d1e3a"/>
+            <stop offset="65%" stop-color="#1e4a7a"/>
+            <stop offset="100%" stop-color="#4a8ab5"/>
+          </linearGradient>
+          <linearGradient id="mainSea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1a4a7a"/>
+            <stop offset="100%" stop-color="#051020"/>
+          </linearGradient>
+          <radialGradient id="lightGlow" cx="65%" cy="30%">
+            <stop offset="0%" stop-color="#c9e8ff" stop-opacity="0.3"/>
+            <stop offset="100%" stop-color="transparent"/>
+          </radialGradient>
+        </defs>
+        <rect width="400" height="400" fill="url(#mainSky)"/>
+        <!-- Light breaking through right -->
+        <rect width="400" height="400" fill="url(#lightGlow)"/>
+        <!-- Dark storm clouds left -->
+        <ellipse cx="60" cy="90" rx="100" ry="45" fill="#0a1020" opacity="0.95"/>
+        <ellipse cx="40" cy="65" rx="70" ry="35" fill="#070d1a" opacity="0.9"/>
+        <ellipse cx="130" cy="110" rx="80" ry="35" fill="#0d1830" opacity="0.8"/>
+        <!-- Lightning bolt -->
+        <polygon points="75,55 62,105 82,100 68,145" fill="#ffd700" opacity="0.85"/>
+        <!-- Clearing right clouds -->
+        <ellipse cx="320" cy="55" rx="75" ry="28" fill="#2a5a8a" opacity="0.5"/>
+        <ellipse cx="370" cy="70" rx="50" ry="22" fill="#4a7aaa" opacity="0.35"/>
+        <!-- Stars in clearing sky -->
+        <circle cx="270" cy="30" r="1.5" fill="white" opacity="0.6"/>
+        <circle cx="295" cy="20" r="1" fill="white" opacity="0.5"/>
+        <circle cx="340" cy="35" r="1.2" fill="white" opacity="0.5"/>
+        <!-- Sea -->
+        <rect y="280" width="400" height="120" fill="url(#mainSea)"/>
+        <!-- Waves left (choppy) -->
+        <path d="M0,290 Q20,278 40,290 Q60,302 80,290 Q100,278 120,290" stroke="#2a7ab8" stroke-width="2.5" fill="none"/>
+        <path d="M0,308 Q25,296 50,308 Q75,320 100,308 Q125,296 150,308" stroke="#2a7ab8" stroke-width="2" fill="none"/>
+        <!-- Waves right (calm) -->
+        <path d="M250,285 Q290,280 330,285 Q360,288 400,285" stroke="#6ab0d0" stroke-width="1.5" fill="none" opacity="0.7"/>
+        <path d="M230,298 Q270,293 310,298 Q350,302 400,298" stroke="#6ab0d0" stroke-width="1" fill="none" opacity="0.5"/>
+        <!-- Boat -->
+        <path d="M155,300 Q200,285 245,300 L240,330 Q200,342 160,330 Z" fill="#5a3a0a"/>
+        <!-- Mast -->
+        <line x1="200" y1="300" x2="200" y2="250" stroke="#7a5a20" stroke-width="3"/>
+        <!-- Sleeping figure on pillow -->
+        <ellipse cx="175" cy="312" rx="20" ry="8" fill="#c9a227" opacity="0.8"/>
+        <circle cx="164" cy="308" r="7" fill="#d4a870" opacity="0.9"/>
+        <!-- Standing figures (disciples) -->
+        <circle cx="215" cy="297" r="6" fill="#d4a870"/>
+        <circle cx="228" cy="295" r="6" fill="#d4a870"/>
+        <circle cx="240" cy="297" r="5" fill="#c49860"/>
+      </svg>
+      <div class="scripture-overlay">"Peace, be still."</div>
+    </div>
+
+    <div class="post-actions">
+      <svg viewBox="0 0 24 24" class="filled"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+    </div>
+    <div class="post-likes">4,391 likes</div>
+    <div class="post-caption">
+      <span class="cap-user">JesusInTheStorm_439</span>
+      And he arose, and rebuked the wind, and said unto the sea: <em>"Peace, be still."</em> And the wind ceased, and there was a great calm. <span class="hashtag">#CalmInTheChaos</span> <span class="hashtag">#GospelOfMark</span> <span class="hashtag">#Mark439</span> <span class="hashtag">#Faith</span> <span class="hashtag">#StormCalmer</span>
+    </div>
+    <div class="post-comments-link">View all 58 comments</div>
+    <div class="post-timestamp">Mark 4:39 · 1st Century AD</div>
+  </div>
+
+  <!-- GOSPEL BACKGROUND SECTION -->
+  <div class="gospel-bg-section" style="margin-top:40px;">
+    <h3>📖 Gospel Background</h3>
+    <div class="bg-grid">
+      <div class="bg-item"><strong>Audience</strong>Persecuted Christians, likely in Rome c. 60 to 70 AD</div>
+      <div class="bg-item"><strong>Style</strong>Fast-paced, action-focused. Uses "immediately" (εὐθύς) repeatedly.</div>
+      <div class="bg-item"><strong>Tradition</strong>Based on oral tradition; vivid eyewitness-style storytelling details</div>
+      <div class="bg-item"><strong>Portrait of Jesus</strong>Emphasizes humanity, suffering, and servant identity</div>
+    </div>
+  </div>
+
+  <!-- ANALYSIS POSTS SECTION -->
+  <div class="exegesis-section">
+    <div class="exegesis-title">📖 Chapter Focus — Mark 4</div>
+
+    <!-- Scripture Passage Post -->
+    <div class="featured-section" style="margin-top:0; margin-bottom:16px;">
+      <div class="post-header">
+        <div class="post-avatar">JIS</div>
+        <div>
+          <div class="post-username-sm">JesusInTheStorm_439</div>
+          <div class="post-location">Scripture Passage · Mark 4:39</div>
+        </div>
+      </div>
+      <div class="post-image-full" style="background: linear-gradient(160deg, #050e1e 0%, #0d2040 40%, #1a4a7a 80%, #2a6a9a 100%); aspect-ratio: 4/3;">
+        <div style="text-align:center; padding: 30px; z-index:1; position:relative;">
+          <div style="font-family:'Playfair Display',serif; font-style:italic; color:white; font-size:20px; line-height:1.7; text-shadow:0 2px 10px rgba(0,0,0,0.8);">
+            "And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm."
+          </div>
+          <div style="color:#8abdd6; font-size:13px; margin-top:14px; letter-spacing:1px; font-weight:600;">MARK 4:39 · KING JAMES VERSION</div>
+        </div>
+      </div>
+      <div class="post-actions">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" width="24" height="24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" width="24" height="24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <div class="post-likes">317 likes</div>
+      <div class="post-caption">
+        <span class="cap-user">JesusInTheStorm_439</span>
+        Mark's Gospel is fast-paced and action-oriented, often emphasizing immediate events rather than long speeches. "Peace, be still" is a short but powerful command, reflecting Mark's style of authority expressed through action rather than status or titles. For early Christians facing persecution, this moment would symbolize reassurance during fear and instability.
+      </div>
+      <div class="post-timestamp">Mark 4:39 · 1st Century AD</div>
+    </div>
+
+    <!-- Profile Picture Justification Post -->
+    <div class="featured-section" style="margin-bottom:16px;">
+      <div class="post-header">
+        <div class="post-avatar">JIS</div>
+        <div>
+          <div class="post-username-sm">JesusInTheStorm_439</div>
+          <div class="post-location">Profile Picture · Boat in the Storm</div>
+        </div>
+      </div>
+      <div class="post-image-full" style="background: linear-gradient(180deg, #020810 0%, #071428 40%, #0d2040 70%, #0a1a30 100%); aspect-ratio: 4/3;">
+        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;top:0;left:0;">
+          <defs>
+            <linearGradient id="ppjSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#020810"/>
+              <stop offset="100%" stop-color="#0d2040"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="300" fill="url(#ppjSky)"/>
+          <ellipse cx="80" cy="55" rx="90" ry="35" fill="#050c18" opacity="0.95"/>
+          <ellipse cx="60" cy="40" rx="65" ry="28" fill="#030810" opacity="1"/>
+          <ellipse cx="280" cy="45" rx="110" ry="32" fill="#060e1e" opacity="0.9"/>
+          <polygon points="110,30 100,80 118,76 105,118" fill="#ffe566" opacity="0.9"/>
+          <line x1="50" y1="90" x2="38" y2="130" stroke="#1a4a7a" stroke-width="1" opacity="0.5"/>
+          <line x1="120" y1="85" x2="108" y2="125" stroke="#1a4a7a" stroke-width="1" opacity="0.45"/>
+          <line x1="200" y1="82" x2="188" y2="122" stroke="#1a4a7a" stroke-width="1" opacity="0.4"/>
+          <line x1="300" y1="88" x2="288" y2="128" stroke="#1a4a7a" stroke-width="1" opacity="0.4"/>
+          <rect y="210" width="400" height="90" fill="#040e20"/>
+          <path d="M0,218 Q30,206 60,218 Q90,230 120,218 Q150,206 180,218 Q210,230 240,218 Q270,206 300,218 Q330,230 360,218 Q385,210 400,218" stroke="#1a4a7a" stroke-width="2" fill="none"/>
+          <path d="M110,215 Q200,202 290,215 L284,240 Q200,252 116,240 Z" fill="#2a1005"/>
+          <line x1="200" y1="215" x2="200" y2="170" stroke="#3a2008" stroke-width="3"/>
+          <path d="M200,173 L230,196 L200,213" fill="#b8a888" opacity="0.65"/>
+          <ellipse cx="158" cy="228" rx="22" ry="7" fill="#c9a227" opacity="0.7"/>
+          <circle cx="146" cy="224" r="8" fill="#b8924a" opacity="0.85"/>
+          <circle cx="245" cy="212" r="7" fill="#0d1e30" stroke="#4a7aaa" stroke-width="1"/>
+          <circle cx="262" cy="210" r="7" fill="#0d1e30" stroke="#4a7aaa" stroke-width="1"/>
+        </svg>
+      </div>
+      <div class="post-actions">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" width="24" height="24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" width="24" height="24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <div class="post-likes">284 likes</div>
+      <div class="post-caption">
+        <span class="cap-user">JesusInTheStorm_439</span>
+        The storm represents fear, uncertainty, and persecution which Mark's audience was experiencing. In Mark 4, Jesus is shown first as a teacher speaking in parables to ordinary people, then as someone physically present in the boat during a storm. The image of the boat on a stormy night reflects how Mark portrays him as present in human struggle and able to bring peace in chaos. The focus on the storm avoids portraying him physically while still representing the message clearly.
+      </div>
+      <div class="post-timestamp">Profile Picture Justification · Mark 4</div>
+    </div>
+
+    <!-- Hashtag Justification Post -->
+    <div class="featured-section" style="margin-bottom:16px;">
+      <div class="post-header">
+        <div class="post-avatar">JIS</div>
+        <div>
+          <div class="post-username-sm">JesusInTheStorm_439</div>
+          <div class="post-location">Hashtag · #CalmInTheChaos</div>
+        </div>
+      </div>
+      <div class="post-image-full" style="background: linear-gradient(135deg, #071428 0%, #0d2040 50%, #1a3a6b 100%); aspect-ratio: 4/3;">
+        <div style="text-align:center; padding: 30px; z-index:1; position:relative;">
+          <div style="font-family:'DM Sans',sans-serif; color:#0095f6; font-size:28px; font-weight:700; letter-spacing:-0.5px;">#CalmInTheChaos</div>
+          <div style="font-family:'DM Sans',sans-serif; color:#0095f6; font-size:20px; font-weight:600; margin-top:8px;">#FaithInTheStorm</div>
+          <div style="width:50px; height:2px; background:#c9a227; margin:18px auto;"></div>
+          <div style="font-family:'Playfair Display',serif; font-style:italic; color:#8abdd6; font-size:15px; line-height:1.6; max-width:280px; margin:0 auto;">
+            "even sleeping on a pillow before being awakened"
+          </div>
+          <div style="color:#4a6a8a; font-size:12px; margin-top:12px;">Mark 4:38 · Humanity Highlighted</div>
+        </div>
+      </div>
+      <div class="post-actions">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" width="24" height="24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" width="24" height="24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <div class="post-likes">512 likes</div>
+      <div class="post-caption">
+        <span class="cap-user">JesusInTheStorm_439</span>
+        <span class="hashtag">#CalmInTheChaos</span> summarizes the central message of Mark 4. The disciples are afraid during the storm, and the situation feels out of control. Mark presents Jesus as physically present, even sleeping on a pillow before being awakened, which emphasizes his humanity. The calming of the storm represents hope during suffering and uncertainty.
+      </div>
+      <div class="post-timestamp">Hashtag Justification · Mark 4</div>
+    </div>
+
+    <!-- Mark's Portrait Post -->
+    <div class="featured-section" style="margin-bottom:16px;">
+      <div class="post-header">
+        <div class="post-avatar">JIS</div>
+        <div>
+          <div class="post-username-sm">JesusInTheStorm_439</div>
+          <div class="post-location">Mark's Portrait of Jesus · Key Insights</div>
+        </div>
+      </div>
+      <div class="post-image-full" style="background: linear-gradient(135deg, #1a2a4a 0%, #0d4a7a 100%); aspect-ratio: 4/3;">
+        <div style="text-align:center; padding:28px 24px; z-index:1; position:relative; width:100%;">
+          <div style="font-family:'Playfair Display',serif; color:#c9e0f0; font-size:22px; margin-bottom:20px;">Mark's Portrait</div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; max-width:320px; margin:0 auto; text-align:left;">
+            <div style="background:rgba(255,255,255,0.08); border-radius:8px; padding:10px 12px; font-size:12px; color:#c9e8f5; border:1px solid rgba(201,162,39,0.3); line-height:1.5;">Teaching through everyday examples — seeds, farming, nature</div>
+            <div style="background:rgba(255,255,255,0.08); border-radius:8px; padding:10px 12px; font-size:12px; color:#c9e8f5; border:1px solid rgba(201,162,39,0.3); line-height:1.5;">Physically present during fear and chaos (in the boat)</div>
+            <div style="background:rgba(255,255,255,0.08); border-radius:8px; padding:10px 12px; font-size:12px; color:#c9e8f5; border:1px solid rgba(201,162,39,0.3); line-height:1.5;">Human experiences: sleeping, exhaustion, emotion</div>
+            <div style="background:rgba(255,255,255,0.08); border-radius:8px; padding:10px 12px; font-size:12px; color:#c9e8f5; border:1px solid rgba(201,162,39,0.3); line-height:1.5;">Authority shown through action, not lengthy discourse</div>
+          </div>
+        </div>
+      </div>
+      <div class="post-actions">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" width="24" height="24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" width="24" height="24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <div class="post-likes">398 likes</div>
+      <div class="post-caption">
+        <span class="cap-user">JesusInTheStorm_439</span>
+        Mark presents Jesus as a relatable teacher and servant who is present in human struggle. Teaching through everyday examples like seeds and farming, physically present in the storm, emotionally and physically human. Authority is demonstrated through action rather than title. A deeply relatable figure for persecuted, ordinary Christians.
+      </div>
+      <div class="post-timestamp">Mark's Portrait · Chapter 4</div>
+    </div>
+
+    <!-- Conclusion Post -->
+    <div class="featured-section" style="margin-bottom:0;">
+      <div class="post-header">
+        <div class="post-avatar">JIS</div>
+        <div>
+          <div class="post-username-sm">JesusInTheStorm_439</div>
+          <div class="post-location">Conclusion · Mark 4 Summary</div>
+        </div>
+      </div>
+      <div class="post-image-full" style="background: linear-gradient(180deg, #020810 0%, #071428 35%, #0d2a50 65%, #1a4a7a 100%); aspect-ratio: 4/3;">
+        <div style="text-align:center; padding:30px; z-index:1; position:relative;">
+          <div style="font-family:'Playfair Display',serif; font-style:italic; color:white; font-size:22px; line-height:1.6; text-shadow:0 2px 12px rgba(0,0,0,0.9); margin-bottom:18px;">
+            "Peace, be still."
+          </div>
+          <div style="color:#c9a227; font-size:12px; letter-spacing:2px; font-weight:600; margin-bottom:18px;">MARK 4:39</div>
+          <div style="width:40px; height:1px; background:#c9a227; margin:0 auto 18px;"></div>
+          <div style="color:#8abdd6; font-size:13px; font-family:'DM Sans',sans-serif; line-height:1.6; max-width:260px; margin:0 auto;">
+            Reassurance and encouragement during suffering
+          </div>
+        </div>
+      </div>
+      <div class="post-actions">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" width="24" height="24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" width="24" height="24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <div class="post-likes">721 likes</div>
+      <div class="post-caption">
+        <span class="cap-user">JesusInTheStorm_439</span>
+        In Mark 4, Jesus is portrayed as both a relatable teacher and a figure who brings peace during chaos. Mark's fast-paced, action-driven narrative style, rooted in oral tradition, presents a deeply human portrait — someone who sleeps on a pillow, who speaks in parables drawn from everyday life, and who commands a storm with three words. For persecuted Christians, this message would provide <strong>reassurance and encouragement during suffering</strong>. <span class="hashtag">#CalmInTheChaos</span> <span class="hashtag">#FaithInTheStorm</span> <span class="hashtag">#GospelOfMark</span>
+      </div>
+      <div class="post-timestamp">Conclusion · Mark 4:39 · 1st Century AD</div>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="ig-footer">
+  @JesusInTheStorm_439 &nbsp;·&nbsp; Gospel of Mark 4:39 &nbsp;·&nbsp; #CalmInTheChaos<br><br>
+  About · Help · Press · API · Jobs · Privacy · Terms · Locations · Top Accounts · Hashtags · Language<br><br>
+  © 2025 Instagram from Meta
+</div>
+
+</body>
+</html>
